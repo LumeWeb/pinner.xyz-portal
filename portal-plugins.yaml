@@ -14,13 +14,13 @@ plugins:
   - module: go.lumeweb.com/portal-plugin-billing
     version: bff9bcea395a121f7fded94ccbb2fd241913217c
   - module: go.lumeweb.com/portal-plugin-quota
-    version: 7fe8a68fcf254b49f6e10ff22d705d8a405ba7f3
+    version: 8835d3e9c9211dce3b825878be818cb8efcb633c
   - module: go.lumeweb.com/portal-plugin-admin
     version: d0dd006379cc6d2353e37d10ac5e310ae452e94d
   - module: go.lumeweb.com/portal-plugin-onboarding
     version: 7e8b271764e59a6213820a7f7ca9136a49b5aea0
   - module: go.lumeweb.com/portal-plugin-sia
-    version: 092017e1faf81e1d3765e86b55287c0f66a4fbb3
+    version: 5024ccbb1733dbee9bec0a10bd64773690c1ebfe
   - module: go.lumeweb.com/portal-plugin-meta
     version: cac91f547ca0955304cebd6a16b1c51de1cc42a2
   - module: go.lumeweb.com/portal-plugin-mcp
