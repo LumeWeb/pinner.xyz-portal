@@ -20,7 +20,7 @@ plugins:
   - module: go.lumeweb.com/portal-plugin-onboarding
     version: 7e8b271764e59a6213820a7f7ca9136a49b5aea0
   - module: go.lumeweb.com/portal-plugin-sia
-    version: 45dc38ee1ebe1ea120d14e451317d72a07c226fc
+    version: f5b975fccf8f5462c2c4203461de6f6bda24dd39
   - module: go.lumeweb.com/portal-plugin-meta
     version: cac91f547ca0955304cebd6a16b1c51de1cc42a2
   - module: go.lumeweb.com/portal-plugin-mcp
