@@ -6,7 +6,7 @@ plugins:
   - module: go.lumeweb.com/portal-plugin-core
     version: 01b69e351918209d923c89cba83672a4cb664e09
   - module: go.lumeweb.com/portal-plugin-dashboard
-    version: 6f0be93f8d527dbf1688690538f942856e301270
+    version: 350d0788cd4f226a5da9321e2d5dc999daed7d27
   - module: go.lumeweb.com/portal-plugin-ipfs
     version: 277ebb07b326a7ef848ce3b3425c8f72ed58ef74
   - module: go.lumeweb.com/portal-plugin-frontend
