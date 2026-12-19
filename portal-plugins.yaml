@@ -1,18 +1,18 @@
 # Portal Plugins Manifest
 # Define the plugins to include when building the custom LumeWeb Portal
 
-portalVersion: aa167a442cbcb6365c4f7ea9d1f7b358dd87241b
+portalVersion: 92373578a78a9e0abfa97da617f90faa7d8d5cde
 plugins:
   - module: go.lumeweb.com/portal-plugin-core
     version: 01b69e351918209d923c89cba83672a4cb664e09
   - module: go.lumeweb.com/portal-plugin-dashboard
-    version: 350d0788cd4f226a5da9321e2d5dc999daed7d27
+    version: 06f1dead05098e3335755c2560468fa8285675c2
   - module: go.lumeweb.com/portal-plugin-ipfs
     version: 277ebb07b326a7ef848ce3b3425c8f72ed58ef74
   - module: go.lumeweb.com/portal-plugin-frontend
     version: e363b4f5356c5d2c104c61f4749a7351ecac0355
   - module: go.lumeweb.com/portal-plugin-billing
-    version: 8c5de72c71ec8167b01be078dfad953fed182c3c
+    version: 512f52a789e1e1697cab060d05b62930f640b4bc
   - module: go.lumeweb.com/portal-plugin-quota
     version: 87890773894236ddcbd842c61e07f238543a83c8
   - module: go.lumeweb.com/portal-plugin-admin
