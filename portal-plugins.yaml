@@ -25,6 +25,8 @@ plugins:
     version: cac91f547ca0955304cebd6a16b1c51de1cc42a2
   - module: go.lumeweb.com/portal-plugin-mcp
     version: 55bca239a7cc9737043db3311b5eb98b76df1824
+  - module: go.lumeweb.com/portal-plugin-dash
+    version: 1158356c52576cfb7e37f8836ffdcaf98b8db39db299949b258c5805a4ebb5f2
 excludes:
   - module: go.opentelemetry.io/contrib/propagators
     version: v0.22.0
